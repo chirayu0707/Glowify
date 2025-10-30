@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Custom Name Neon Sign — Glowify</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&family=Lobster&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- NAVBAR: same markup as index.html -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="logo-dot"></span> Glowify</a>
+
+      <div class="nav-wrap">
+        <nav class="main-nav">
+          <ul class="nav-list top-nav">
+            <li><a class="nav-link" href="index.html">Home</a></li>
+            <li><a class="nav-link" href="product.html">Custom Neon</a></li>
+            <li><a class="nav-link" href="cart.html">Cart</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="nav-icons">
+        <a href="cart.html" class="cart-link">Cart (<span id="cartCountTop">0</span>)</a>
+        <button class="hamburger" id="hamburgerTop">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container product-page">
+    <div class="product-grid">
+      <!-- Left: visual preview -->
+      <div class="product-media">
+        <div class="media-main">
+          <div id="neonDisplayWrap" class="neon-display">
+            <div id="neonPreview" class="neon-text">Your Name</div>
+          </div>
+        </div>
+
+        <div class="media-thumbs">
+          <div class="thumb active">Preview</div>
+          <div class="thumb">Photo</div>
+          <div class="thumb">Packaging</div>
+        </div>
+      </div>
+
+      <!-- Right: customizer -->
+      <div class="product-info">
+        <h1 class="product-title">Custom Name Neon Sign</h1>
+        <p class="product-sub">6mm cast acrylic • Premium LED neon-flex • Adapter included</p>
+
+        <div class="price-row">
+          <div class="price" id="priceTag">₹1,299</div>
+          <div class="lead-time">Lead time: <strong>7–10 days</strong></div>
+        </div>
+
+        <div class="customizer-card">
+          <label class="label">Enter Text</label>
+          <input id="neonText" class="input" maxlength="20" placeholder="Type name or word">
+
+          <div class="inline-row">
+            <div class="field">
+              <label class="label">Font</label>
+              <select id="fontSelect" class="select">
+                <option value="'Pacifico', cursive">Pacifico (Script)</option>
+                <option value="'Lobster', cursive">Lobster</option>
+                <option value="'Poppins', sans-serif">Poppins</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="label">Size</label>
+              <select id="sizeSelect" class="select">
+                <option value="50">Small</option>
+                <option value="80" selected>Medium</option>
+                <option value="110">Large</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="label">Color</div>
+          <div class="swatches" id="colorSwatches">
+            <!-- Buttons created in JS (but initial ones for progressive enhancement) -->
+            <div class="swatch active" data-color="#ff4db6" style="background:#ff4db6;"></div>
+            <div class="swatch" data-color="#4db6ff" style="background:#4db6ff;"></div>
+            <div class="swatch" data-color="#fff5e6" style="background:#fff5e6;"></div>
+            <div class="swatch" data-color="#4dffb6" style="background:#4dffb6;"></div>
+            <div class="swatch" data-color="#b84dff" style="background:#b84dff;"></div>
+          </div>
+
+          <div class="qty-row">
+            <label class="label">Quantity</label>
+            <input id="qty" type="number" min="1" value="1" class="qty-input">
+            <div class="spacer"></div>
+            <button id="previewButton" class="btn btn-outline">Preview</button>
+          </div>
+
+          <div class="actions">
+            <button id="addToCartBtn" class="btn btn-primary large">Add to cart — <span id="priceInline">₹1299</span></button>
+            <button id="buyNowBtn" class="btn btn-ghost">Buy Now</button>
+          </div>
+
+          <div class="small-text">Free secure packaging • Warranty 6 months (electronics)</div>
+        </div>
+
+        <div class="accordion">
+          <div class="acc-item">
+            <h4>Materials & Specs</h4>
+            <p>6mm cast acrylic backing, LED neon-flex, adapter included. Hangs using stand-offs.</p>
+          </div>
+          <div class="acc-item">
+            <h4>Shipping & Returns</h4>
+            <p>Packed with layered foam + corrugated box. 7 days return for defects.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-left">© 2025 Glowify</div>
+      <div class="footer-right">support@glowify.example</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
